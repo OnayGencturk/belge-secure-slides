@@ -9,13 +9,20 @@ Build the presentation and decide what the audience sees. Slides brings layout, 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
 
-## Windows interface previews
+## See the current Windows interface
 
-These application screenshots show earlier Office 0.4.47 and Encryptor 0.1.1 interfaces. They are historical previews, not captures of the latest package or installer. Document contents are synthetic examples. The explanatory diagrams below are separate from these application captures.
+Actual native Windows application captures from the runtime prepared for Office 0.4.56 and Encryptor 0.1.10. Document contents are synthetic examples. Light and dark views are shown; explanatory diagrams below are separate.
 
-![Belge Secure Slides Windows interface](docs/images/slides-windows.jpg)
+![Belge Secure Slides, light interface](docs/images/slides-windows.jpg)
 
 A three-slide project presentation in Slides.
+
+<details>
+<summary>Slides: dark interface</summary>
+
+![Belge Secure Slides, dark interface](docs/images/slides-windows-dark.jpg)
+
+</details>
 
 ## Keep a presentation’s design consistent.
 
