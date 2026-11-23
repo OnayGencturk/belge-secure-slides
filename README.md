@@ -8,14 +8,24 @@ Build the presentation and decide what the audience sees. Slides brings layout, 
 
 ## Explore the workspace
 
-![Belge Secure Slides with notes beneath the slide, light theme](docs/images/slides-workspace-light.png)
+Keep slide thumbnails, speaker notes and object tools together while building the presentation. Collapse the task tools when they are not needed, or use full view with the slide list and notes still beside your work. Audience presentation is a separate mode.
+
+![Belge Secure Slides, expanded workspace](docs/images/workspace-slides-expanded-light.jpg)
+
+| Compact panels | Full-screen workspace |
+| --- | --- |
+| [![Belge Secure Slides: compact panels, light theme](docs/images/workspace-slides-compact-light.jpg)](docs/images/workspace-slides-compact-light.jpg) | [![Belge Secure Slides: full-screen workspace, light theme](docs/images/workspace-slides-fullscreen-light.jpg)](docs/images/workspace-slides-fullscreen-light.jpg) |
 
 <details>
-<summary>Explore the dark theme</summary>
+<summary>See these views in the dark appearance</summary>
 
-![Belge Secure Slides with notes beneath the slide, dark theme](docs/images/slides-workspace-dark.png)
+| Expanded workspace | Compact panels | Full-screen workspace |
+| --- | --- | --- |
+| [![Belge Secure Slides: expanded workspace, dark theme](docs/images/workspace-slides-expanded-dark.jpg)](docs/images/workspace-slides-expanded-dark.jpg) | [![Belge Secure Slides: compact panels, dark theme](docs/images/workspace-slides-compact-dark.jpg)](docs/images/workspace-slides-compact-dark.jpg) | [![Belge Secure Slides: full-screen workspace, dark theme](docs/images/workspace-slides-fullscreen-dark.jpg)](docs/images/workspace-slides-fullscreen-dark.jpg) |
 
 </details>
+
+[Compare all working views](docs/WORKSPACE-VIEWS.md) · [Explore the Office family](https://github.com/OnayGencturk/belge-secure-office)
 
 ## Edit the content where it belongs.
 
