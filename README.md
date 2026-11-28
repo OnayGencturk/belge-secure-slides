@@ -43,7 +43,7 @@ Reuse layouts stored in the presentation and edit supported placeholders and mas
 
 ## Start with a design, in the language you need.
 
-Start with a blank presentation or choose a reusable template. The development library includes **22 presentation designs**, each available in **Turkish, English, French, Dutch (Belgium) and German**. Six new design families add 30 localized PPTX variants, alongside the existing Belge designs.
+Start with a blank presentation or choose a reusable template. Presentation designs are available in **Turkish, English, French, Dutch (Belgium) and German**, including project stories, pitches, workshops and personal occasions.
 
 Choose the document language, inspect the first-slide preview and create the selected presentation directly. Designs retain their intended page format, including widescreen 16:9 layouts. The presentation remains editable; replace sample content before sharing it.
 
@@ -89,6 +89,14 @@ An administrator can choose a starting template, approved output folders and pro
 
 Choose Slides when the audience view, the presenter’s private context and the protected working file all deserve attention, alongside the slides themselves.
 
+## Take the presentation with you, without changing how you edit.
+
+Choose a blank presentation or one template gallery with language selection and previews. Keep the slide list and the speaker-note strip beside the canvas, including editing full view. The shared settings screen groups appearance, editing, working methods and product information into focused tabs.
+
+Prepare presentations locally, under Business rules or from an authorised Library area. Open a Library presentation in Slides and save it back while keeping supported background transfers separate from editing. Live simultaneous co-editing is not part of this Library workflow.
+
+[Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Slides on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
@@ -113,6 +121,8 @@ Supported object-animation information can be saved in PPTX, but object effects 
 Playback depends on codecs and size limits; complex imported structures may be unsupported. Review your actual presentation, and use a current package for the features described.
 
 </details>
+
+[Working methods and settings](docs/WORKING-METHODS.md)
 
 ## Use and support
 
