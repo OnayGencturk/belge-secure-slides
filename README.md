@@ -89,6 +89,12 @@ Keep the source figures in Sheets, the written report in Docs and the presentati
 
 An administrator can choose a starting template, approved output folders and protection rules through Business. You can prepare a separate copy without turning that handoff into your new working file.
 
+## Protect the presentation you keep and the copy you share
+
+Open a password-protected Bsecure presentation in the Slides tab. The Office lock menu controls encrypted work for supported saves and lets you make a separate protected copy with a different password. The speaker console keeps notes out of the audience window during the show. Review the PPTX or PDF you intend to share for what it actually includes, especially speaker notes in the editable presentation.
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
+
 ## Keep your working context with you.
 
 Choose Slides when the audience view, the presenter’s private context and the protected working file all deserve attention, alongside the slides themselves.
