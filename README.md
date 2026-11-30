@@ -6,6 +6,10 @@ Build the presentation and decide what the audience sees. Slides brings layout, 
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
+[Open the illustrated step-by-step Slides guide](docs/STEP-BY-STEP.md). Open a PPTX presentation, select a slide and add speaker notes.
+
+Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
+
 ## Explore the workspace
 
 Keep slide thumbnails, speaker notes and object tools together while building the presentation. Collapse the task tools when they are not needed, or use full view with the slide list and notes still beside your work. Audience presentation is a separate mode.
